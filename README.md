@@ -1,5 +1,5 @@
 # ==========================================
-# Project: NovaStructure EnergySys
+# Project: NovaStructure Energy
 # Description:
 # A dynamic environment where creativity meets structure,
 # powering projects with energy and innovation.
