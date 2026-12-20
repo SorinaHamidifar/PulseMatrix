@@ -1,5 +1,5 @@
 # ==========================================
-# Project: NovaStructure Ener
+# Project: NovaStructure En
 # Description:
 # A dynamic environment where creativity meets structure,
 # powering projects with energy and innovation.
